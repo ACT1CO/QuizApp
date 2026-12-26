@@ -15,3 +15,4 @@ class ExampleInstrumentedTest {
         assertEquals("ru.student.quizapp", appContext.packageName)
     }
 }
+
