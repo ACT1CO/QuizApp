@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="load_error">Не удалось загрузить вопросы</string>
+    <string name="progress">Вопрос %1$d из %2$d</string>
+    <string name="quiz_complete">Викторина завершена</string>
+    <string name="result">Правильных ответов: %1$d из %2$d</string>
+    <string name="back_to_menu">В главное меню</string>
+</resources>
